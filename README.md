@@ -40,3 +40,7 @@ AuraCNC is an AI-powered rapid prototyping platform that transforms images taken
 - Luvya Lamba
 - Rishab Kumar Jha
 - Dhriti Dhall
+
+## Old code
+
+`old_code/laser_engraver_v1/` holds the first gyro-mirror laser engraver (Anvaya, SIH 2025): its firmware, a Java desktop app and image-to-G-code scripts. See its README.
